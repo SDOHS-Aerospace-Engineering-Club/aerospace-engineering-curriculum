@@ -1,90 +1,158 @@
-Aerospace Engineering Curriculum
+# Aerospace Engineering Curriculum
 
-Overview
+### [OC Aerospace Engineering] | Academic Year 2026–2027
 
-This curriculum was developed by [OC Aerospace Engineering] to provide students with a structured introduction to aerospace engineering through scientific research, engineering design, experimentation, and practical applications.
+\<p align="center">   \<strong>RESEARCH • DESIGN • EXPERIMENT • ENGINEER\</strong> \</p>
 
-The curriculum runs throughout the academic year, from September through May.
+---
 
-Educational Objectives
+## About This Curriculum
 
-Students will develop an understanding of:
+This curriculum is a structured, yearlong aerospace engineering education program developed by **[OC Aerospace Engineering]**.
 
-Aerodynamics and the physics of flight
+Designed to introduce students to the principles and applications of aerospace engineering, the program combines scientific theory, technical research, engineering design, and experimental investigation.
 
-Newton's laws and applied mechanics
+Students progress from foundational aerospace concepts to applied engineering projects, including wind tunnel research and participation in **The American Rocketry Challenge (TARC)**.
 
-Aircraft and rocket stability
+## Program Objectives
 
-Aerospace materials and structural engineering
+Students completing this curriculum should develop the ability to:
 
-Wind tunnel experimentation
+- Understand fundamental aerospace engineering principles.
+- Apply physics and mathematics to engineering problems.
+- Analyze aerodynamic forces and flight characteristics.
+- Understand aircraft and rocket stability.
+- Conduct and document scientific experiments.
+- Interpret engineering data and research findings.
+- Communicate technical information professionally.
+- Collaborate on multidisciplinary engineering projects.
 
-Engineering design and analysis
+---
 
-Scientific research and technical documentation
+## Annual Curriculum
 
-Aerospace engineering applications
+| Quarter | Schedule             | Primary Focus                                     |
+| :-----: | -------------------- | ------------------------------------------------- |
+|  **Q1** | September – November | Aerospace Fundamentals & Wind Tunnel Introduction |
+|  **Q2** | December – February  | Rocket Engineering, TARC & Aerodynamic Research   |
+|  **Q3** | March – May          | TARC Competition & Engineering Evaluation         |
 
-Annual Curriculum
+### Q1 — Aerospace Fundamentals
 
-Quarter
+**September – November**
 
-Months
+Introduction to aerospace engineering and the scientific principles governing flight.
 
-Primary Focus
+Topics include:
 
-Q1
+- Introduction to aerospace engineering
+- Newton's laws of motion
+- Four forces of flight
+- Aerodynamics and airfoils
+- Lift, drag, and airflow
+- Flight mechanics and stability
+- Introduction to propulsion
+- Wind tunnel fundamentals and introductory experiments
 
-September–November
+**Primary Outcome:** Establish a foundation in aerospace engineering and complete an introductory aerodynamic investigation.
 
-Aerospace Fundamentals and Wind Tunnel Introduction
+### Q2 — Rocket Engineering & TARC
 
-Q2
+**December – February**
 
-December–February
+Application of engineering principles to model rocketry and competition-related research.
 
-Rocket Engineering, TARC, and Wind Tunnel Research
+Topics include:
 
-Q3
+- Rocket engineering fundamentals
+- Flight dynamics and stability
+- Aerospace design principles
+- Engineering analysis and simulation
+- TARC competition requirements
+- Wind tunnel experimentation and data analysis
+- Research-based design evaluation
+- Technical documentation
 
-March–May
+**Primary Outcome:** Develop documented engineering research and prepare for the TARC competition.
 
-TARC Competition, Engineering Evaluation, and Final Projects
+### Q3 — Competition & Engineering Evaluation
 
-Curriculum Structure
+**March – May**
 
-Quarter 1 — Aerospace Fundamentals
+Application of the year's learning through competition participation, technical evaluation, and final engineering projects.
 
-Introduction to aerospace engineering, aerodynamics, flight mechanics, and experimental aerodynamics.
+Topics include:
 
-Quarter 2 — Rocket Engineering and TARC
+- TARC competition preparation
+- Engineering performance analysis
+- Experimental data interpretation
+- Design evaluation
+- Technical reporting
+- Engineering presentations
+- Final project development
+- Annual research review
 
-Application of engineering principles to the American Rocketry Challenge, design analysis, and wind tunnel research.
+**Primary Outcome:** Complete a documented engineering project and evaluate the team's progress throughout the academic year.
 
-Quarter 3 — Competition and Engineering Evaluation
+---
 
-Competition preparation, engineering documentation, performance evaluation, and final project presentations.
+## Curriculum Organization
 
-Teaching Approach
+| Directory                          | Contents                                                  |
+| ---------------------------------- | --------------------------------------------------------- |
+| `00 - Curriculum Overview`         | Program objectives and educational framework              |
+| `01 - Quarter 1`                   | Aerospace fundamentals                                    |
+| `02 - Quarter 2`                   | Rocket engineering and TARC                               |
+| `03 - Quarter 3`                   | Competition and engineering evaluation                    |
+| `04 - Lesson Plans`                | Individual lesson materials                               |
+| `05 - Assignments and Assessments` | Student exercises and evaluations                         |
+| `06 - Research and References`     | Technical papers, publications, and educational resources |
 
-The curriculum emphasizes:
+---
 
-Scientific understanding
+## Teaching & Learning Methodology
 
-Research-based learning
+The curriculum follows an engineering-centered learning approach:
 
-Engineering problem-solving
+1. **Learn:** Study the scientific principles behind aerospace systems.
+2. **Research:** Examine technical publications and engineering resources.
+3. **Design:** Apply theoretical knowledge to engineering challenges.
+4. **Experiment:** Investigate concepts through supervised testing and observation.
+5. **Analyze:** Interpret data and evaluate results.
+6. **Document:** Maintain technical records and communicate findings.
 
-Experimental investigation
+## Documentation Standards
 
-Technical documentation
+All curriculum materials should include relevant learning objectives, technical references, and supporting documentation.
 
-Collaborative projects
+Engineering projects should maintain records of their research, methodology, results, limitations, and conclusions.
 
-Documentation
+## Technical Resources
 
-All lessons, research references, assignments, and project records are organized within this repository.
+- [NASA Technical Reports Server](https://ntrs.nasa.gov/)
+- [American Institute of Aeronautics and Astronautics](https://www.aiaa.org/)
+- [NASA STEM Resources](https://www.nasa.gov/learning-resources/)
+- [The American Rocketry Challenge](https://www.rocketrychallenge.org/)
+- [MIT OpenCourseWare](https://ocw.mit.edu/)
 
-Organization: [OC Aerospace Engineering]
-Academic Year: 2026–2027
+---
+
+## Program Information
+
+| Category           | Information                                   |
+| ------------------ | --------------------------------------------- |
+| Organization       | [OC Aerospace Engineering]                                   |
+| Academic Year      | 2026–2027                                     |
+| Program Duration   | September – May                               |
+| Subject Area       | Aerospace Engineering                         |
+| Primary Activities | Research, Engineering Design, Experimentation |
+
+---
+
+\<p align="center">
+&#x20; \<strong>Developing the next generation of aerospace engineers.\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Maintained by [OC Aerospace Engineering] • Last Updated: November 2026\</sub>
+\</p>
