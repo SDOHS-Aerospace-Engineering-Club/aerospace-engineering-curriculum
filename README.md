@@ -149,10 +149,10 @@ Engineering projects should maintain records of their research, methodology, res
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Developing the next generation of aerospace engineers.\</strong>
-\</p>
+<p align="center">
+  <strong>Developing the next generation of aerospace engineers.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<sub>Maintained by [OC Aerospace Engineering] • Last Updated: November 2026\</sub>
-\</p>
+<p align="center">
+  <sub>Maintained by [OC Aerospace Engineering] • Last Updated: November 2026</sub>
+</p>
