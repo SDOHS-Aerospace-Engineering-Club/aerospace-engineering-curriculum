@@ -2,7 +2,7 @@
 
 ### [OC Aerospace Engineering] | Academic Year 2026–2027
 
-\<p align="center">   \<strong>RESEARCH • DESIGN • EXPERIMENT • ENGINEER\</strong> \</p>
+<p align="center">   <strong>RESEARCH • DESIGN • EXPERIMENT • ENGINEER\</strong></p>
 
 ---
 
